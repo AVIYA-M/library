@@ -14,7 +14,7 @@ class Book{
 
 }
 
-class service {
+class serviceBook {
 
     constructor()
     {

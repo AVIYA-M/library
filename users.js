@@ -8,7 +8,7 @@ constructor(id,name,book){
 }
 
 }
-class service {
+class serviceUser {
 
     constructor()
     {
