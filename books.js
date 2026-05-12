@@ -1,3 +1,4 @@
+let cnt=0;
 class Book{
     bookId;
     bookName;
@@ -5,8 +6,8 @@ class Book{
     isTooken;
 
 
-    constructor(id,name,category){
-        this.bookId=id;
+    constructor(name,category){
+        this.bookId=++cnt;
         this.bookName=name;
         this.category=category;
         this.isTooken='false';
@@ -21,11 +22,11 @@ class serviceBook {
         this.bookArr=[];
     }
     findBook(id) {
-            return this.bookArr.find(book=>book.bookId=id);
+            return this.bookArr.find(book=>book.bookId===id);
 
     }
     printBooks(){
-        this.bookArr.forech(book=>console.log(book));
+        this.bookArr.forEach(book=>console.log(book));
     }
     addBook(book){
         this.bookArr.push(book);
@@ -35,7 +36,7 @@ class serviceBook {
 
     }
     updateBook(id,items){
-        const book=findBook(id);
+        const book=this.findBook(id);
         if(book){
             Object.assign(book,items);
         }

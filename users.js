@@ -15,11 +15,11 @@ class serviceUser {
         this.userArr=[];
     }
     findUser(id) {
-            return this.userArr.find(user=>user.userId=id);
+            return this.userArr.find(user=>user.userId===id);
 
     }
     printUsers(){
-        this.userArr.forech(user=>console.log(user));
+        this.userArr.forEach(user=>console.log(user));
     }
     addUser(user){
         this.userArr.push(user);
